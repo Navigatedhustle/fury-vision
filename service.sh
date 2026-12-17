@@ -3,9 +3,10 @@ set -euo pipefail
 source env.sh
 export OPENCV_IO_MAX_IMAGE_PIXELS=16777216
 case "$1" in
- rtsp) exec bin/mediamtx state/rtsp.yml ;;
+ rtsp) echo $$ >state/rtsp.pid; exec bin/mediamtx state/rtsp.yml ;;
  vl) exec ./vl.sh ;;
  app)
+  echo $$ >state/app.pid
   sha256sum -c --quiet state/engines.sha256
   sha256sum -c --quiet replay.sha256
   cp voices/care-*.wav state/
