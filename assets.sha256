@@ -1,0 +1,12 @@
+22de7e20d483e69b1ed202beafe1d237b0e1d99d7ddb7c3d4895fb1036c3384d  models/det.onnx
+5c0a4bf67953e6d2ac43ce15e77dc9d5d354ae18430a47d2c5963a7bc5683e3c  models/pose.onnx
+f7fbb6c5c11a1bb70f3d445e4ddec5d144ea89ad5649c081ef976f9b24a0b741  state/pose.zip
+a2bc508667e1016024d4a335627c1f3d866a0b9e70a2279fed299b18e756e3d1  state/asr.tar.bz2
+f02bca188f6faef3e226fa2dcbe9bc0a472b00d479d4172a600b1c590ba89c4b  bin/mediamtx
+8e87db9faa4f875a1edbae708cfc817ded30ea24a0a249a7f30ae46015d53bf7  bin/mediamtx_v1.22.1_linux_arm64.tar.gz
+8f283488bbcf19754910cc1ae7349c567918d6367c596e5a75d4751e0080eee0  state/uv.whl
+e9d4d269a5e946eb5f29d494fb4f777f448981f7bc6bdc1283596204da5fe57c  bin/uv
+d58544679ea4bc6ac563d1f545eb7d474bd6cfa467f0a6e2c1dc1c7d37e3c35d  models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8/tokens.txt
+0222a86147299d4dee90edf95b6d13827edb42ad8b7c9cf0b2582f030937c0b5  models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8/decoder.int8.onnx
+269c3819b33395c9a85b68afa6378d76cb52ccb2f38cb9e657285c23e0a1ebe8  models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8/encoder.int8.onnx
+cbd02f3696e9944970111fb439d9c3fd365a80374565f13f2b9c7007d253fc98  models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8/joiner.int8.onnx

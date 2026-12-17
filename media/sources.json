@@ -1,0 +1,82 @@
+[
+  {
+    "id": 0,
+    "url": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject%202/Fall/02.mp4",
+    "sha256": "a8825d89c0955f6817c74438f4900b022988a43aca7b99ccab34c086fc14b429",
+    "width": 1280,
+    "height": 720,
+    "fps": 29.829898554670393,
+    "duration": 8.448,
+    "prepared": "b22ce821627fae6e50a9b516f67f59817f98a33102346fa21a1ff669d05f91a2"
+  },
+  {
+    "id": 1,
+    "url": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject%203/ADL/06.mp4",
+    "sha256": "1953d8a5305e7d8da22ac3dd2f6ca1128c63f3671aaf71761d9dbf9e4f82b971",
+    "width": 1280,
+    "height": 720,
+    "fps": 29.847742974042525,
+    "duration": 8.949605,
+    "prepared": "07180c6e7543dab0630bd42bb26c35f8cf62cf399fa960a465d83503602f767b"
+  },
+  {
+    "id": 2,
+    "url": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject%202/ADL/01.mp4",
+    "sha256": "700b8e5e81952f83d62ec0016555d2f8a3d38a9d62ebd1e6c907e12b14aa8d20",
+    "width": 1280,
+    "height": 720,
+    "fps": 29.841139814516836,
+    "duration": 11.401583,
+    "prepared": "bd094207bf5034f5556df21d688c603571fc31ec8b40063387ad8e0540bb8f6c"
+  },
+  {
+    "id": 3,
+    "url": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject%203/ADL/04.mp4",
+    "sha256": "6fa12e415b47769e2a27e99a0efcb57393bb01cc88c58da3ad752aeda0a09ed3",
+    "width": 1280,
+    "height": 720,
+    "fps": 29.852231454301208,
+    "duration": 10.049467,
+    "prepared": "f9e1fdeb6a6b04a407a22fe9f7b1b453e7664bbdda7c306e83a5f86db2523b9d"
+  },
+  {
+    "id": 4,
+    "url": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject%202/ADL/07.mp4",
+    "sha256": "75d01033fa0e56d2ad6ee06a59b583d920b3167c8e7aabee6098ff550019a316",
+    "width": 1280,
+    "height": 720,
+    "fps": 29.86131420567365,
+    "duration": 13.018125,
+    "prepared": "b4d87bde70f9ccf3022d501af3cdec565d577dc7e425de9a8e10aa72b8c377cf"
+  },
+  {
+    "id": 5,
+    "url": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject%203/ADL/02.mp4",
+    "sha256": "ccfd632e5b6422672be2f068f13394b9b120eb861cec9d06ba8b85d84e26e10d",
+    "width": 1280,
+    "height": 720,
+    "fps": 29.8767719953598,
+    "duration": 9.150521,
+    "prepared": "bccfcd8bcb80c4d3e32ef0eee79863f6e2ea549d0d11c8b246f8025a4d810cd6"
+  },
+  {
+    "id": 6,
+    "url": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject%203/Fall/07.mp4",
+    "sha256": "86a20851a1d3bfacbe11d8977972f95a256893b80cd4de66dc7bb224a4dca55b",
+    "width": 1280,
+    "height": 720,
+    "fps": 29.804773195647837,
+    "duration": 9.029667,
+    "prepared": "1397e2b441401ece1742ee879a0075a62dcd64f48a282b35e12152d11e646f86"
+  },
+  {
+    "id": 7,
+    "url": "https://raw.githubusercontent.com/ekramalam/GMDCSA24-A-Dataset-for-Human-Fall-Detection-in-Videos/d3edb5d8d5c1d047270c11139396796469d08fbc/Subject%203/ADL/09.mp4",
+    "sha256": "5100230c1f7d22a400ca810b9eef7162853cb556484648bf5c9fbf1844df618d",
+    "width": 1280,
+    "height": 720,
+    "fps": 29.835518842244696,
+    "duration": 7.775967,
+    "prepared": "d1ab9f84dee3864531fb7cb06db000cb01440e86c10771462d0fcdd9deeb0687"
+  }
+]

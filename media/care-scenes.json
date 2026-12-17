@@ -1,0 +1,102 @@
+[
+  {
+    "id": 40,
+    "source": {
+      "file": "walk41.mp4",
+      "sha256": "e3d8130b5df60aeb744de8ad33b9c8f00182bb3b31cfcf3fb6784bdada3dd2f0",
+      "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+      "synthetic": true
+    },
+    "sha256": "9de9a72f23419b009116b918ffe3318a2546b11408e19212e48a4a97611e3634"
+  },
+  {
+    "id": 41,
+    "source": {
+      "file": "cauca2Walk.avi",
+      "path": "Dataset CAUCAFall/CAUCAFall/Subject.2/Walk/WalkS2.avi",
+      "sha256": "dd87d6d2b7dad7c12623ed6b148f5fff8ce2665651b03ba5829a6a1192d9f162",
+      "url": "https://data.mendeley.com/public-api/zip/7w7fccy7ky/download/5"
+    },
+    "sha256": "b4c527436124a87d54eac648fce738f1d04994f79e2e21ef1e4b566be7576efc"
+  },
+  {
+    "id": 42,
+    "source": {
+      "file": "cauca2Pick.avi",
+      "path": "Dataset CAUCAFall/CAUCAFall/Subject.2/Pick up object/PickupobjectS2.avi",
+      "sha256": "fd7f3a1e42185b6ce58d74095085bf06a35909454a0c99dae42f18cb8b62949f",
+      "url": "https://data.mendeley.com/public-api/zip/7w7fccy7ky/download/5"
+    },
+    "sha256": "1690bf0c7ca55b6cdb15864a527fe337afdfce65f23bd1164f28bd66a9ec3752"
+  },
+  {
+    "id": 43,
+    "source": {
+      "file": "cauca2Sit.avi",
+      "path": "Dataset CAUCAFall/CAUCAFall/Subject.2/Sit down/SitDownS2.avi",
+      "sha256": "e5cb284651fddc54c844116cacad043a769f965932d5e2eb2f98e8cfba1ef310",
+      "url": "https://data.mendeley.com/public-api/zip/7w7fccy7ky/download/5"
+    },
+    "sha256": "54e1a62149be4d20c1119b324914614fb2425316892f6dcc62034e14b9604f50"
+  },
+  {
+    "id": 44,
+    "source": {
+      "file": "daily91.mp4",
+      "sha256": "bbb53fe840b4b9fed5d163655be0ec4bb1defe997864eeeea4c534e0de576a98",
+      "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+      "synthetic": true
+    },
+    "sha256": "3b2dc56db4ecf6419eb709d509248747fa8e9c93cb324a2ddc949b8a1832ac84"
+  },
+  {
+    "id": 45,
+    "source": {
+      "file": "synth21.mp4",
+      "sha256": "45b9bd5061e914f906bbc4c5cd2d1e5f05f05009823f275c36d759e1f56a7c54",
+      "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+      "synthetic": true
+    },
+    "sha256": "92ea7405a530d71ecbb13d0a32c136e283ba1d6e8f5bf9ffb2848ff4863a00a0"
+  },
+  {
+    "id": 46,
+    "source": {
+      "file": "cauca7Sit.avi",
+      "path": "Dataset CAUCAFall/CAUCAFall/Subject.7/Sit down/SitDownS7.avi",
+      "sha256": "dcaab5988cd5b5ff4cafaa7b9bd2fdb5331687c23eb0673803f4df92c1efcd0b",
+      "url": "https://data.mendeley.com/public-api/zip/7w7fccy7ky/download/5"
+    },
+    "sha256": "934fa309ccb5f4ad2670473a2595b065f0430870dfa59e7787d6c53450336e8e"
+  },
+  {
+    "id": 47,
+    "source": {
+      "file": "cauca1Walk.avi",
+      "path": "Dataset CAUCAFall/CAUCAFall/Subject.1/Walk/WalkS1.avi",
+      "sha256": "2a1cd10ea795086e8bbdfe50027c0e31fedacc556c7327298bf0f1aa2840b6f1",
+      "url": "https://data.mendeley.com/public-api/zip/7w7fccy7ky/download/5"
+    },
+    "sha256": "76718e2c6e964f5029b825122ae9abe1d237efbbf790b88152b63bea88f4adb8"
+  },
+  {
+    "id": 48,
+    "source": {
+      "file": "cauca9Pick.avi",
+      "path": "Dataset CAUCAFall/CAUCAFall/Subject.9/Pick up object/PickupobjectS9.avi",
+      "sha256": "e394dd8361318ba6a11537b182119d33c1a42d7339721492bfc542f108e70b4c",
+      "url": "https://data.mendeley.com/public-api/zip/7w7fccy7ky/download/5"
+    },
+    "sha256": "aa6076371f1d7a10c407ef3908be17b06637325588e4d2b9d963b6e27ed6d574"
+  },
+  {
+    "id": 49,
+    "source": {
+      "file": "cauca7Walk.avi",
+      "path": "Dataset CAUCAFall/CAUCAFall/Subject.7/Walk/WalkS7.avi",
+      "sha256": "006033704c9c155c70730ca0750cff8e94a319954ab00b3b6574cb189c3ea8db",
+      "url": "https://data.mendeley.com/public-api/zip/7w7fccy7ky/download/5"
+    },
+    "sha256": "1a9e44ced1431323a3ef69f85b04383deb498be9d19dc2b6c6d5a32f9c655c08"
+  }
+]

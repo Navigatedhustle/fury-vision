@@ -1,0 +1,109 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Fury Vision | Fresh Fury installation and acceptance guide</title>
+<style>
+@page{size:letter;margin:0}
+@font-face{font-family:Inter;src:url(../public/inter.woff2);font-weight:100 900}
+*{box-sizing:border-box}body{color:#142c43;font:14.3px/1.43 Inter,Arial;margin:0}
+section{height:11in;width:8.5in;position:relative;padding:43px 52px 54px;break-after:page}
+section:last-child{break-after:auto}
+header,footer{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:580;letter-spacing:.5px;color:#516982}
+header{padding-bottom:14px;border-bottom:1px solid #cad8e4}
+header b{font-size:17px;color:#0864af}footer{position:absolute;bottom:31px;left:58px;right:58px;padding-top:11px;border-top:1px solid #ccdae6;font-size:11px}
+h1{font-size:38px;line-height:1.14;letter-spacing:-1.65px;margin:22px 0 10px}
+h2{font-size:19px;letter-spacing:-.45px;margin:16px 0 5px}
+p{margin:6px 0 11px}strong{font-weight:665}.lede{font-size:16px;color:#46637b}
+aside{margin:14px 0;border-left:4px solid #068477;background:#e7f7f4;padding:12px 16px;line-height:1.5}
+.warn{border-color:#c0601b;background:#fff3e4}
+pre{padding:11px 15px;border-radius:8px;background:#102d4a;color:white;font:13px/1.48 'DejaVu Sans Mono',monospace;white-space:pre-wrap;overflow-wrap:anywhere;margin:10px 0 13px}
+code{font:14px 'DejaVu Sans Mono',monospace;color:#035c9c}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0}
+.grid div{padding:12px 16px;background:#edf5fc;border-radius:10px}
+.grid b{display:block;color:#065fa5;font-size:20px;margin-bottom:3px}
+table{border-collapse:collapse;font-size:14px;width:100%;margin:12px 0 20px}
+td,th{vertical-align:top;text-align:left;padding:8px 11px;border-bottom:1px solid #d4e1ec}th{background:#eaf3fb}td:first-child{width:30%;font-weight:620}
+a{color:#075ca3}ul{padding-left:20px;margin:8px 0}li{margin:6px 0}
+</style>
+<section>
+<header><b>Fury Vision</b>INSTALLATION GUIDE &nbsp; / &nbsp; GB300</header>
+<h1>Start with a fresh Fury</h1>
+<p class="lede">Install four replay rooms, a browser camera, local speech recognition and a reviewer dashboard on one HP ZGX Fury.</p>
+<div class="grid"><div><b>Core installation</b>Ubuntu 24.04 ARM64 with a GB300, NVIDIA driver and CUDA 13. Reserve 15 GiB free.</div><div><b>Optional video review</b>Reserve 120 GiB additional space. The local Nemotron model adds a written scene review.</div></div>
+<aside class="warn"><strong>Supervised demonstrations only.</strong> The system can miss movement or misinterpret speech. It never calls, texts or dispatches emergency services. Keep a human reviewer present. Never perform a fall for a demonstration.</aside>
+<h2>1 &nbsp; Check the workstation</h2>
+<p>Sign in to the Fury as the user who will run the dashboard. Use a terminal in that session. These checks should show <code>aarch64</code>, Ubuntu 24.04, a GB300 and a working user service manager.</p>
+<pre>uname -m
+grep PRETTY_NAME /etc/os-release
+nvidia-smi -L
+systemctl --user show -p Version
+df -h "$HOME"</pre>
+<h2>2 &nbsp; Install system prerequisites</h2>
+<p>Use administrator privileges only for the operating system packages. The installer needs internet access for Python packages, models and the streaming server. Keep the factory NVIDIA stack in place.</p>
+<pre>sudo apt-get update
+sudo apt-get install -y git curl ca-certificates build-essential
+sudo apt-get install -y python3.12 python3.12-dev libespeak-ng1</pre>
+<p>The tested host used driver 595.99.02 and Python 3.12.3. The installer selects the GB300 by its unique GPU identifier.</p>
+</section>
+<section>
+<header><b>Fury Vision</b>INSTALL &nbsp; / &nbsp; LAUNCH</header>
+<h1>Build and launch</h1>
+<p class="lede">Use a new folder under your home directory. Run as your regular user. Use the archive below if the repository is not available.</p>
+<h2>3 &nbsp; Get the release</h2>
+<pre id="clone">cd "$HOME"
+git clone https://github.com/Navigatedhustle/fury-vision.git
+cd fury-vision</pre>
+<p>For a transferred archive, place <code>fury-vision.tar.gz</code> and its checksum file in your home directory. Use the following commands instead of cloning.</p>
+<pre>cd "$HOME"
+sha256sum -c fury-vision.tar.gz.sha256
+tar -xzf fury-vision.tar.gz
+cd fury-vision</pre>
+<h2>4 &nbsp; Prepare the models and verify the runtime</h2>
+<pre>./fury setup
+./fury doctor</pre>
+<p>Setup verifies the replay and speech assets, installs a local Python environment and builds TensorRT engines on this GPU. Let it finish even during quiet periods. If a download fails, check connectivity and repeat setup. Never copy a different machine’s engine files.</p>
+<h2>5 &nbsp; Start the dashboard</h2>
+<pre>./fury start
+./fury status
+./fury links</pre>
+<aside><strong>Look for “Core ready”.</strong> Open the presenter link in Chrome or Edge on the Fury. Keep the complete link private. It contains an access key. The audience link is read-only and still grants access to video.</aside>
+<p>For automatic startup when this user signs in, run <code>./fury enable</code>. The workstation must stay awake and the user service manager must be running.</p>
+</section>
+<section>
+<header><b>Fury Vision</b>CLIENT &nbsp; / &nbsp; ACCEPTANCE</header>
+<h1>Run an acceptance check</h1>
+<h2>6 &nbsp; Connect a laptop if desired</h2>
+<p>In Windows PowerShell or a client terminal, replace <code>USER</code> and <code>FURY_HOST</code> with your Fury login and reachable hostname or address. Confirm the SSH host fingerprint with the administrator. Keep this window open.</p>
+<pre>ssh -o ExitOnForwardFailure=yes -L 127.0.0.1:8787:127.0.0.1:8787 USER@FURY_HOST</pre>
+<p>In the remote shell, run <code>cd ~/fury-vision &amp;&amp; ./fury links</code>. Open the complete localhost presenter link on the laptop. Keep the app and RTSP ports private. Use a second presenter session for the reviewer.</p>
+<h2>7 &nbsp; Verify the response paths</h2>
+<table><tr><th>Action in Care</th><th>Expected behavior</th></tr>
+<tr><td>Run fall demo</td><td>Choose the older-adult AI video and help sample. A possible fall prompts a voice check. A help request creates a simulated call recommendation.</td></tr>
+<tr><td>No reply test</td><td>Two unanswered listening turns queue a human review. A reviewer can acknowledge and simulate a call.</td></tr>
+<tr><td>Okay sample</td><td>The reply remains available for review. No call is queued.</td></tr>
+<tr><td>Quick stress test</td><td>With unpaired replay feeds, watch the wall scale through 4, 8 and 16 streams until a target is missed. Check that the original feeds return. Use longer stages to assess load.</td></tr></table>
+<h2>8 &nbsp; Rehearse on the client camera</h2>
+<p>Select <strong>Connect camera → Preview camera &amp; microphone</strong>. Allow both devices, check the microphone meter and test the speaker. With everyone’s consent, select <strong>Start live monitoring</strong>. Keep the full body and floor in frame.</p>
+<aside>Use <strong>Practice check</strong> to start a voice rehearsal manually. Wait for “Listening”, then say “I need help”. Confirm the alert in the second presenter tab and select <strong>Stop camera</strong> to release the devices.</aside>
+</section>
+<section>
+<header><b>Fury Vision</b>OPERATIONS &nbsp; / &nbsp; RECOVERY</header>
+<h1>Recover and maintain</h1>
+<p class="lede">Use the installation directory on the Fury. Keep an independent human check in place during any interruption.</p>
+<pre>cd ~/fury-vision
+./fury status
+./fury logs</pre>
+<table><tr><th>Symptom</th><th>What to check</th></tr>
+<tr><td>Service stopped</td><td>Read the logs and check disk space and <code>nvidia-smi</code>. After fixing the cause, run <code>./fury restart</code>. Repeated crashes trigger a restart limit. Wait five minutes before retrying.</td></tr>
+<tr><td>Port busy</td><td>Stop the conflicting installation or close a duplicate SSH tunnel. Port 8787 is the dashboard and 18554 is the replay broker.</td></tr>
+<tr><td>Device unavailable</td><td>Use the full localhost URL, allow microphone and camera access and close competing camera apps. Reconnect the camera after a gateway restart.</td></tr>
+<tr><td>Driver changed</td><td>Run <code>./fury stop</code>, then <code>./fury setup</code> and <code>./fury start</code>. Verify all four feeds before resuming.</td></tr></table>
+<h2>Optional advanced review</h2>
+<p>Only after checking the <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4">NVIDIA model terms</a> and available memory, run the commands below. This activates pinned model code and downloads large weights. The core voice flow works independently.</p>
+<pre>./fury stop
+./fury setup --review
+./fury start</pre>
+<h2>Privacy and handover</h2>
+<p>Signed-in viewers can see shared video. Presenters can read temporary transcripts. Evidence is held in memory for up to 15 minutes or 32 incidents. Restarting clears it. The local reviewer database keeps minimal records and flags interrupted check-ins. Imported clips persist separately.</p>
+<p>Use <code>./fury stop</code> to end a session or <code>./fury disable</code> to also turn off login startup. Keep the state directory, credentials and imported footage private.</p>
+</section>
+<script>document.querySelectorAll("section").forEach((s,i)=>s.insertAdjacentHTML("beforeend",'<footer><span>FURY VISION &nbsp; / &nbsp; SUPERVISED DEMO &nbsp; / &nbsp; 17 DEC 2026</span><span>0'+(i+1)+' &nbsp; / &nbsp; 04</span></footer>'))</script>

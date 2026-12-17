@@ -1,0 +1,20 @@
+{
+  "gap": 5.098,
+  "issues": [
+    "1 analysis <99%",
+    "1 decode <99%",
+    "1 gap >1s",
+    "preview missing or stale",
+    "stale room"
+  ],
+  "reviews": [
+    {
+      "status": "Rejected / unavailable \u00b7 ValueError",
+      "elapsed": 62.698
+    },
+    {
+      "status": "Returned",
+      "elapsed": 41.183
+    }
+  ]
+}

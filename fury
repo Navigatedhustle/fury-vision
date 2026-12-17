@@ -1,0 +1,27 @@
+#!/bin/bash
+set -eo pipefail
+cd "$(dirname "$(realpath "$0")")"
+umask 077
+case "${1:-}" in
+ setup) shift; exec bash setup.sh "$@" ;;
+ doctor) exec bash doctor.sh ;;
+ links) for r in presenter audience; do
+    [[ -s state/$r ]] || { echo "Run ./fury start first."; exit 1; }
+    printf '%s http://localhost:%s/#%s\n' "$r" "${PORT:-8787}" "$(cat state/$r)"
+    done; exit ;;
+esac
+export PORT=${PORT:-8787} RTSP_PORT=${RTSP_PORT:-18554}
+case "${1:-}" in
+ stop|status|logs|disable|remove-services) exec .venv/bin/python manage.py "$1" ;;
+esac
+source env.sh
+case "${1:-}" in
+ start|restart|enable) exec .venv/bin/python manage.py "$1";;
+ demo|reset) op=pair; if [[ $1 = reset ]];then op=reset;fi
+ python -c 'from client import post;print(post("/api/control",dict(op="'$op'")))' ;;
+ bench) shift; if [[ ${1:-} = cancel ]];then touch state/cancel;else exec python -u bench.py "$@";fi;;
+ report) exec python report.py "${2:-}";;
+ test) python vision.py; pytest -q test_*.py ;;
+ build) npm ci --ignore-scripts; node_modules/.bin/esbuild app.tsx --bundle --minify --outfile=public/ui.js;;
+ *) echo 'Usage: ./fury setup [--review] | doctor | start | enable | status | logs | links | restart | stop | disable | remove-services | test | build | demo | reset | bench | report';;
+esac

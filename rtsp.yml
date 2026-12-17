@@ -1,0 +1,10 @@
+moq: no
+logLevel: error
+rtspAddress: 127.0.0.1:18554
+rtspTransports: [tcp]
+rtmp: no
+hls: no
+webrtc: no
+srt: no
+paths:
+  all_others:

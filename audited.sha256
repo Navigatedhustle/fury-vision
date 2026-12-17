@@ -1,0 +1,17 @@
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  models/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4/__init__.py
+83f0c11fd9fb4da4a3de434759e1a18958b69f9fce672bafed4346a616ec20d4  models/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4/configuration_nemotron_h_omni.py
+b0f1ea1d8136272635bc8d6eeba0564542a4e48474ae98b2d8ed74b0fc5d20ce  models/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4/configuration_radio.py
+0344e8432097e0718672d6529c68fd6095c36bea176500f131d203d1c7d497e0  models/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4/image_processing_nemotron_h_omni.py
+dfe88cc516f27b1dc8508ec7e448d81143aaf13d01400f5f93525b7f1271d929  models/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4/modeling_nemotron_h_omni.py
+ceec4c1ecd2a2649a79e74b16a2ea4af60e6cd11fbecebbd681c33fb1fccb943  models/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4/modeling_radio.py
+406bc7689161d19e2a01e34f0ac8a7cc1bbc927f664d03bae3d23d00ea27f11a  models/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4/processing_nemotron_h_omni.py
+14e03de50a523c1b6b4542c22d38ec11cadc515a95752e5a4c8246967f620857  models/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4/ultra_v3_reasoning_parser.py
+1369e90b19976f99ce2070eb21ade8fcb4af640f008e14e82af5c5e89a9cc816  models/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4/chat_template.jinja
+35189a8038d1b1f934e58cba50eb7e97b42a4da569424e35b9fd1048058bc7ea  models/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4/config.json
+c67c90fcadf0e7ef78b663eb159664b36a35ffb9dd2523096e226e5c3d1b0e5f  models/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4/generation_config.json
+b797654d89e25e9bd13617cb1d216ff5fad78cb6a8b99ba0cd0fbcf20050d75a  models/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4/hf_quant_config.json
+c368acdbcfe882236af1ec79df4a1fb6127e6ed9f742d59c01c21fe96ddc2741  models/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4/model.safetensors.index.json
+0b80e5c895052ff2d8e528eca719a6b6e39b7b1b60afb0b94553ffae948e22bc  models/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4/preprocessor_config.json
+ce813d598192df1b09813631b5f9c78f31c1e2e8d291c7c660c8dfa92a9597a7  models/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4/processor_config.json
+d0432ad8b1c2984a2e2dca82e1933e3fd5628df6e95c51fba4c3ee9950dce299  models/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4/tokenizer.json
+89fa70d31734c0c75ffdcee4114449f8cf8abd64bc233d420b58e25763f91aba  models/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4/tokenizer_config.json
