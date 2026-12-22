@@ -67,3 +67,11 @@ See [asset attribution and limitations](NOTICES.md) and [release checks](docs/Ve
 ## Privacy
 
 No real camera recordings, credentials, operator transcripts or customer state ship with this repository. Only use footage you have permission to share. A signed-in viewer can see active video. Presenters can see temporary speech results. Camera audio is sent during listening windows. The application limits in-memory incident evidence to 15 minutes or 32 incidents. Imported files, reviewer records, metrics and local test outputs can persist. Keep these private and apply your organization’s retention policy. Monitor disk space and review service logs. Do not expose the demo on a public network.
+
+## License
+
+The original application source in this revision is licensed under the [Apache License, Version 2.0](LICENSE) (`Apache-2.0`).
+
+See [media and model notices](NOTICES.md) for replay footage, attribution requirements and limits on public use. This license covers no recording or likeness rights.
+
+Separately licensed components, model weights, datasets and media retain their own terms. The license does not grant rights to use third party branding or imply endorsement.
